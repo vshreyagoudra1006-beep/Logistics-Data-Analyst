@@ -1,0 +1,5 @@
+Scenario,Predicted_Delivery_Time
+Baseline,53.15
+10% Distance Reduction,51.65
+20% Delay Reduction,53.15
+10% Distance + 20% Delay Reduction,51.65
